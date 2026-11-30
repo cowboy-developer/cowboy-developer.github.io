@@ -14,11 +14,11 @@ const App = () => (
             {/*<ShowcaseSection />*/}
         <Navbar />
         <Hero />
+        <Experience />
         <Tecnologias />
         <LogoShowcase />
-        <Experience />
-        <FeatureCards />
         <SobreMi />
+        <FeatureCards />
         <Contact />
         <Footer />
     </>

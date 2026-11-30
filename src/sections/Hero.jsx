@@ -64,7 +64,7 @@ const Hero = () => {
                         <Button
                             text="Ve mi trabajo"
                             className="md:w-80 md:h-16 w-60 h-12"
-                            id="counter"
+                            targetId="work"
                         />
                     </div>
                 </header>

@@ -47,7 +47,7 @@ const Tecnologias = () => {
                     {techStackImgs.map((tech) => (
                         <div
                             key={tech.name}
-                            className="card-border tech-card overflow-hidden group xl:rounded-full rounded-lg"
+                            className="card-border tech-card overflow-hidden group rounded-2xl"
                         >
                             <div className="tech-card-animated-bg" />
                             <div className="tech-card-content">

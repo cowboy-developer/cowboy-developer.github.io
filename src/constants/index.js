@@ -1,10 +1,6 @@
 const navLinks = [
     {
-        name: "Trabajo",
-        link: "#work",
-    },
-    {
-        name: "Experiencia",
+        name: "Trabajo y Experiencia",
         link: "#work",
     },
     {
@@ -156,7 +152,7 @@ const techStackIcons = [
 const expCards = [
     {
         icon: "💬",
-        title: "E-commerce AutoFlow",
+        title: "E-commerce AutoFlow (en proceso)",
         place: "Desarrollador Java Jr. Full Stack · Equipo de 6 personas",
         date: "Septiembre - Diciembre 2026",
         imgPath: "/images/projects/autoflow.png",
@@ -169,16 +165,20 @@ const expCards = [
         ],
     },
     {
-        icon: "⚙️",
-        title: "Implementación Back-End",
-        place: "Desarrollador Back-End · Hackatón",
+        icon: "📒",
+        title: "Konectagenda",
+        place: "Desarrollador Java · Aplicación de consola en equipo",
         date: "Noviembre 2026",
-        imgPath: "/images/projects/backend.png",
-        review: "Proximamente",//"Proyecto de hackatón donde construimos la parte del servidor con Java.",
-        tech: "Java · Spring Boot · MySQL",
+        imgPath: "/images/projects/Konectagenda.png",
+        review: "Agenda telefónica en consola hecha con Java, que permite gestionar contactos con validaciones y sin duplicados.",
+        tech: "Java · POO · Git · GitHub",
         responsibilities: [
-            "Proximamente.",
-            //"ESCRIBE AQUÍ un segundo logro o aprendizaje.",
+            "Programé la clase Agenda: creación con tamaño máximo o por defecto (10 contactos) y gestión de contactos.",
+            "Documenté los atributos y métodos de cada clase en un Excel para que el equipo trabajara con la misma referencia.",
+            "Diseñé el diagrama de ramas de Git para trabajar en paralelo sin pisarnos el código.",
+        ],
+        links: [
+            { label: "Ver repositorio", url: "https://github.com/erickainfante16/Konectagenda" },
         ],
     },
     {
@@ -239,7 +239,7 @@ const aboutCards = [
         icon: "😉",
         name: "Lo personal",
         mentions: "Lo que me motiva",
-        review: "Me gusta resolver problemas, y por eso descubrí la programación. En mi tiempo libre edito videos, algo que me permite ser creativo. Ahora mismo sigo profundizando en el inglés, y aprendiendo Spring Boot, MySQL, React y Tailwind CSS para crecer como desarrollador Full Stack.",
+        review: "Me gusta resolver problemas, y por eso descubrí la programación. En mi tiempo libre edito videos, algo que me permite ser creativo. Ahora mismo sigo profundizando en el inglés, y aprendiendo Spring y MySQL para crecer como desarrollador Full Stack.",
     },
 ];
 
@@ -253,18 +253,30 @@ const socialImgs = [
         imgPath: "/images/fb.png",
     },*/
     {
-        name: "github",
-        imgPath: "/images/logos/github.svg",
-        url: "https://github.com/cowboy-developer",
-    },
-    {
         name: "linkedin",
         imgPath: "/images/linkedin.png",
         url: "https://linkedin.com/in/kevinaldaba",
     },
+    {
+        name: "github",
+        imgPath: "/images/logos/github.svg",
+        url: "https://github.com/cowboy-developer",
+    },
 ];
 
-
+const codingProfiles = [
+    {
+        name: "HackerRank",
+        imgPath: "/images/logos/hackerrank.svg",
+        url: "https://www.hackerrank.com/profile/aldabahernandez1",
+    },
+    {
+        name: "Codeforces",
+        imgPath: "/images/logos/codeforces.svg",
+        url: "https://codeforces.com/profile/cowboy_developer",
+        // invert: true,  // descomenta si el logo es negro y se pierde sobre el fondo
+    },
+];
 
 export {
     words,
@@ -278,4 +290,5 @@ export {
     techStackIcons,
     techStackImgs,
     navLinks,
+    codingProfiles,
 };

@@ -22,8 +22,8 @@ const Footer = () => {
                     ))}
                 </div>
                 <div className="flex flex-col justify-center">
-                    <p className="text-center md:text-end">
-                        {new Date().getFullYear()}.
+                    <p className="text-center md:text-end cursor-default">
+                        © {new Date().getFullYear()} Kevin Aldaba. Todos los derechos reservados.
                     </p>
                 </div>
             </div>
